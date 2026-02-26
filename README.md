@@ -7,7 +7,7 @@ Just clean generation.
 ---
 
 ## Live Demo
-https://qrgenerator-liard.vercel.app/
+https://qr-generatorr-3520y0pdk-prakhar-pratap-singhs-projects.vercel.app/
 
 ---
 
@@ -64,3 +64,4 @@ npm install
 # Run locally
 npm run dev
 ```
+
